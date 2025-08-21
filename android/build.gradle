@@ -19,3 +19,5 @@ buildscript {
 }
 
 apply plugin: "com.facebook.react.rootproject"
+
+// -------- vector-icons 的 Ionicons 配置（新增部分）--------

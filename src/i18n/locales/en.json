@@ -1,0 +1,26 @@
+{
+  "tab": {
+    "home": "Home",
+    "assets": "Assets",
+    "records": "Records",
+    "profile": "Profile"
+  },
+  "home": {
+    "title": "Home",
+    "desc": "Overview of total assets, trends and quick actions"
+  },
+  "assets": {
+    "title": "Assets",
+    "desc": "Manage crypto & traditional assets in one place"
+  },
+  "records": {
+    "title": "Records",
+    "desc": "Add income/expense and position changes"
+  },
+  "profile": {
+    "title": "Profile",
+    "desc": "Login, subscription, settings and more",
+    "switchLang": "Switch language (EN/ZH)",
+    "currentLang": "Current language: {{lang}}"
+  }
+}

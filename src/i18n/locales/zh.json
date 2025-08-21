@@ -1,0 +1,26 @@
+{
+  "tab": {
+    "home": "首页",
+    "assets": "资产",
+    "records": "记账",
+    "profile": "我的"
+  },
+  "home": {
+    "title": "首页",
+    "desc": "这里将展示总资产、趋势与快捷入口"
+  },
+  "assets": {
+    "title": "资产",
+    "desc": "统一管理数字资产与传统资产"
+  },
+  "records": {
+    "title": "记账",
+    "desc": "添加收支/持仓变动记录"
+  },
+  "profile": {
+    "title": "我的",
+    "desc": "登录、订阅、设置与更多",
+    "switchLang": "切换语言（中/英）",
+    "currentLang": "当前语言：{{lang}}"
+  }
+}

@@ -117,3 +117,9 @@ dependencies {
         implementation jscFlavor
     }
 }
+// 仅拷贝 Ionicons 字体
+project.ext.vectoricons = [
+    iconFontNames: [ 'Ionicons.ttf' ]
+]
+
+// 执行拷贝到 app/src/main/assets/fonts/

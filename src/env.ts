@@ -1,0 +1,3 @@
+// src/env.ts
+export const SUPABASE_URL = "https://mkrjfqjaxzzcffhysxqu.supabase.co";
+export const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1rcmpmcWpheHp6Y2ZmaHlzeHF1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTU1MDQ4MTIsImV4cCI6MjA3MTA4MDgxMn0.d1S6IfVifLr5MPIdrrn_YooVuxOajPIf1B4MrHn1MIU";
